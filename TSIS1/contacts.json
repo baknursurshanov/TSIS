@@ -1,0 +1,30 @@
+[
+    {
+        "name":"Ali",
+        "email":"ali@gmail.com",
+        "birthday":"2006-05-01",
+        "group":"Friend",
+        "phones":[
+            {
+                "phone":"87001112233",
+                "type":"mobile"
+            },
+            {
+                "phone":"87273334455",
+                "type":"home"
+            }
+        ]
+    },
+    {
+        "name":"Dana",
+        "email":"dana@gmail.com",
+        "birthday":"2005-11-20",
+        "group":"Family",
+        "phones":[
+            {
+                "phone":"87007778899",
+                "type":"mobile"
+            }
+        ]
+    }
+]

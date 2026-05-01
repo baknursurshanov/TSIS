@@ -1,0 +1,5 @@
+{
+    "snake_color": [255, 105, 180],
+    "grid": true,
+    "sound": true
+}
